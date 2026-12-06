@@ -22,7 +22,7 @@ uuid = "1.25.0"
 [dev-dependencies]
 cucumber = "0.23.0"
 futures-util = "0.3.34"
-rstest = "0.28.0"
+rstest = "0.29.0"
 # A real IANA tzdb for the recurring-task scenarios' `TimezoneResolver`
 # double (DST gaps are the point of some of them). Same version and features
 # `anamnesis-adapters` already locks; not a new dependency of the workspace.
